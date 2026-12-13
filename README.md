@@ -31,22 +31,20 @@ I design and run Apple device fleets and the identity infrastructure behind them
 
 ---
 
-## Featured: Agent Self-Heal
+## Featured: A.S.H. (Agent Self-Heal)
 
-<a href="https://github.com/IDavenportWA/jamf-toolkit/tree/main/Scripts/AgentSelfHeal"><img src="https://raw.githubusercontent.com/IDavenportWA/jamf-toolkit/main/Scripts/AgentSelfHeal/images/agent-self-heal-wordmark.png" alt="Agent Self-Heal" width="420" align="right"></a>
+<a href="https://github.com/IDavenportWA/jamf-toolkit/tree/main/Scripts/AgentSelfHeal"><img src="https://raw.githubusercontent.com/IDavenportWA/jamf-toolkit/main/Scripts/AgentSelfHeal/images/ash-banner.png" alt="A.S.H. Agent Self-Heal" width="100%"></a>
 
-Keeps the apps a Mac must have (EDR, VPN, DLP) installed, running and current, and only opens a ticket once the automation has run out of moves. A rewrite, for this portfolio, of the pattern behind the 82% → 98% compliance push.
+**A.S.H.** runs on **W.R.E.N.C.H.**: Watches, Repairs, Enforces, Nudges, Checks, Heals. It keeps the apps a Mac must have (EDR, VPN, DLP) installed, running and current, and only opens a ticket once the automation has run out of moves. A rewrite, for this portfolio, of the pattern behind the 82% → 98% compliance push.
 
 - Restart, then reinstall, then escalate once to Slack, Teams or a ticket queue
-- A compliance deadline, with each app's own icon and a themeable persona for the service desk
+- A compliance deadline, with each app's own icon, and a mascot (Agent ASH) the service desk can rename and re-skin
 - Configured from one profile, App Auto-Patch style, and lint-checked in CI
-
-<br clear="right">
 
 <table>
 <tr>
-<td width="50%"><img src="https://raw.githubusercontent.com/IDavenportWA/jamf-toolkit/main/Scripts/AgentSelfHeal/images/couldnt-fix.png" alt="Agent Self-Heal: couldn't fix, with support contacts"></td>
-<td width="50%"><img src="https://raw.githubusercontent.com/IDavenportWA/jamf-toolkit/main/Scripts/AgentSelfHeal/images/fixed.png" alt="Agent Self-Heal: fixed"></td>
+<td width="50%"><img src="https://raw.githubusercontent.com/IDavenportWA/jamf-toolkit/main/Scripts/AgentSelfHeal/images/couldnt-fix.png" alt="A.S.H.: couldn't fix, with support contacts"></td>
+<td width="50%"><img src="https://raw.githubusercontent.com/IDavenportWA/jamf-toolkit/main/Scripts/AgentSelfHeal/images/fixed.png" alt="A.S.H.: fixed"></td>
 </tr>
 </table>
 
@@ -69,7 +67,7 @@ Keeps the apps a Mac must have (EDR, VPN, DLP) installed, running and current, a
 
 | Repo | What it does |
 |---|---|
-| [**jamf-toolkit**](https://github.com/IDavenportWA/jamf-toolkit) | Scripts, Extension Attributes and configuration profiles for Jamf Pro, each with its own README. Agent Self-Heal, Platform SSO enrollment-gap remediation, restart and patch prompts |
+| [**jamf-toolkit**](https://github.com/IDavenportWA/jamf-toolkit) | Scripts, Extension Attributes and configuration profiles for Jamf Pro, each with its own README. A.S.H. (Agent Self-Heal), Platform SSO enrollment-gap remediation, restart and patch prompts |
 | [**jamf-fleet-reports**](https://github.com/IDavenportWA/jamf-fleet-reports) | Python automation for Jamf Pro fleet operations: compliance reporting, stale devices, smart group audits, policy drift. **Read-only by design**, OAuth2 client credentials |
 | [**jamf-compliance-bridge**](https://github.com/IDavenportWA/jamf-compliance-bridge) | Syncs Jamf smart-group compliance into Okta and Entra ID groups, so Conditional Access gates on live device health. **Dry-run by default** |
 
@@ -79,7 +77,7 @@ Keeps the apps a Mac must have (EDR, VPN, DLP) installed, running and current, a
 <tr>
 <td width="33%" valign="top"><a href="https://github.com/IDavenportWA/jamf-toolkit/tree/main/Scripts/ForcePlatformSSO"><img src="https://raw.githubusercontent.com/IDavenportWA/jamf-toolkit/main/Scripts/ForcePlatformSSO/images/status-card.png" alt="ForcePlatformSSO status card"></a><br><sub><b>ForcePlatformSSO</b><br>walks the user through Platform SSO registration</sub></td>
 <td width="33%" valign="top"><a href="https://github.com/IDavenportWA/jamf-toolkit/tree/main/Scripts/RestartMac"><img src="https://raw.githubusercontent.com/IDavenportWA/jamf-toolkit/main/Scripts/RestartMac/images/restart-required-defer.png" alt="RestartMac deferrable prompt"></a><br><sub><b>RestartMac</b><br>deferrable restart prompt, firmer as uptime grows</sub></td>
-<td width="33%" valign="top"><a href="https://github.com/IDavenportWA/jamf-toolkit/tree/main/Scripts/AgentSelfHeal"><img src="https://raw.githubusercontent.com/IDavenportWA/jamf-toolkit/main/Scripts/AgentSelfHeal/images/prompt.png" alt="Agent Self-Heal reinstall prompt"></a><br><sub><b>Agent Self-Heal</b><br>reinstall prompt with deferrals</sub></td>
+<td width="33%" valign="top"><a href="https://github.com/IDavenportWA/jamf-toolkit/tree/main/Scripts/AgentSelfHeal"><img src="https://raw.githubusercontent.com/IDavenportWA/jamf-toolkit/main/Scripts/AgentSelfHeal/images/prompt.png" alt="A.S.H. reinstall prompt"></a><br><sub><b>A.S.H.</b><br>reinstall prompt with deferrals</sub></td>
 </tr>
 </table>
 
@@ -90,7 +88,7 @@ Several tools in `jamf-toolkit` come in **pairs**: a control that enforces somet
 | Control | Verified by |
 |---|---|
 | [Jamf Connect privilege elevation](https://github.com/IDavenportWA/jamf-toolkit/tree/main/ConfigProfiles/JamfConnectPrivilegeElevation): 15-minute self-service admin with a mandatory reason | [Elevation reasons](https://github.com/IDavenportWA/jamf-toolkit/tree/main/ExtensionAttributes/PrivilegeElevationReasons) |
-| [Agent Self-Heal](https://github.com/IDavenportWA/jamf-toolkit/tree/main/Scripts/AgentSelfHeal): keeps required security apps healthy, with a compliance deadline | [Agent health](https://github.com/IDavenportWA/jamf-toolkit/tree/main/ExtensionAttributes/AgentHealth) |
+| [A.S.H. (Agent Self-Heal)](https://github.com/IDavenportWA/jamf-toolkit/tree/main/Scripts/AgentSelfHeal): keeps required security apps healthy, with a compliance deadline | [Agent health](https://github.com/IDavenportWA/jamf-toolkit/tree/main/ExtensionAttributes/AgentHealth) |
 | AI app allowlist | [AI app inventory](https://github.com/IDavenportWA/jamf-toolkit/tree/main/ExtensionAttributes/AIAppInventory) |
 | [VS Code extension allowlist](https://github.com/IDavenportWA/jamf-toolkit/tree/main/ConfigProfiles/VSCodeEnterpriseRestrictions): blocks unapproved AI assistants | [Installed extensions](https://github.com/IDavenportWA/jamf-toolkit/tree/main/ExtensionAttributes/VSCodeExtensions) |
 | FileVault enforcement | [Secure token holders](https://github.com/IDavenportWA/jamf-toolkit/tree/main/ExtensionAttributes/SecureTokenUsers) |
