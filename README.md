@@ -12,11 +12,11 @@ I design and run Apple device fleets and the identity infrastructure behind them
 | | |
 |---|---|
 | **Fleet scale** | Managed macOS fleets from **300 to 2,800+ endpoints** with Jamf Pro and Intune in global enterprise environments |
-| **Compliance** | Drove endpoint compliance from **82% → 98%** through automated remediation and smart group engineering |
+| **Compliance** | Drove endpoint compliance from **82% → 98%** with self-healing remediation and smart group engineering (the pattern is in [AgentSelfHeal](https://github.com/IDavenportWA/jamf-toolkit/tree/main/Scripts/AgentSelfHeal)) |
 | **Platform SSO** | Engineered a phased rollout across a Mac fleet, with custom tooling that catches silent enrollment failures. Production against Microsoft Entra ID; validated against Okta in a developer tenant |
 | **Automation** | Cut onboarding and provisioning time by **80%** with Jamf workflow automation and Okta lifecycle management (joiner / mover / leaver) |
 | **Regulated environments** | **Zero audit findings** across two review cycles on a Federal/DoD GCC High tenant, and full **14-day patching SLAs** under UK Cyber Essentials |
-| **AI governance** | Run my organization's AI tool-approval program, governing GitHub Copilot and Claude Code adoption |
+| **AI governance** | Ran the AI tool-approval program: inventoried the AI apps on the fleet, moved from a blocklist to an allowlist with a staged pilot, and governed GitHub Copilot and Claude Code adoption |
 
 ---
 
@@ -37,6 +37,8 @@ Inside `jamf-toolkit`, several tools are built as **pairs** — a control that e
 | Control | Verified by |
 |---|---|
 | [Jamf Connect privilege elevation](https://github.com/IDavenportWA/jamf-toolkit/tree/main/ConfigProfiles/JamfConnectPrivilegeElevation) — 15-minute self-service admin with a mandatory reason | [Elevation reasons](https://github.com/IDavenportWA/jamf-toolkit/tree/main/ExtensionAttributes/PrivilegeElevationReasons) |
+| [Agent self-heal](https://github.com/IDavenportWA/jamf-toolkit/tree/main/Scripts/AgentSelfHeal) — restarts, then reinstalls, a broken security agent on check-in, and escalates once after repeated failures | [Agent health](https://github.com/IDavenportWA/jamf-toolkit/tree/main/ExtensionAttributes/AgentHealth) |
+| AI app allowlist | [AI app inventory](https://github.com/IDavenportWA/jamf-toolkit/tree/main/ExtensionAttributes/AIAppInventory) |
 | [VS Code extension allowlist](https://github.com/IDavenportWA/jamf-toolkit/tree/main/ConfigProfiles/VSCodeEnterpriseRestrictions) — blocks unapproved AI assistants | [Installed extensions](https://github.com/IDavenportWA/jamf-toolkit/tree/main/ExtensionAttributes/VSCodeExtensions) |
 | FileVault enforcement | [Secure token holders](https://github.com/IDavenportWA/jamf-toolkit/tree/main/ExtensionAttributes/SecureTokenUsers) |
 | App Auto-Patch | [Per-title patch results](https://github.com/IDavenportWA/jamf-toolkit/tree/main/ExtensionAttributes/AppAutoPatchStatus) |
@@ -50,7 +52,7 @@ Inside `jamf-toolkit`, several tools are built as **pairs** — a control that e
 | Area | |
 |---|---|
 | **MDM & Endpoint** | Jamf Pro · Platform SSO · Microsoft Intune · Apple Business Manager · macOS security baselines |
-| **Identity** | Okta (Certified Professional) · Microsoft Entra ID · Conditional Access · SSO · SCIM provisioning (app-level: Adobe, Expensify, HRIS) · Active Directory |
+| **Identity** | Microsoft Entra ID · Okta (Certified Professional) · Conditional Access · SSO · SCIM provisioning (app-level: Adobe, Expensify, HRIS) · Active Directory |
 | **Cloud & Automation** | AWS · Azure · Python · Bash · PowerShell · Docker · Jamf API |
 | **ITSM & Collaboration** | Jira · Confluence · ServiceNow · Microsoft 365 · Zoom & Teams Admin |
 
