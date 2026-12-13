@@ -70,7 +70,7 @@ Keeps the apps a Mac must have (EDR, VPN, DLP) installed, running and current, a
 | Repo | What it does |
 |---|---|
 | [**jamf-toolkit**](https://github.com/IDavenportWA/jamf-toolkit) | Scripts, Extension Attributes and configuration profiles for Jamf Pro, each with its own README. Agent Self-Heal, Platform SSO enrollment-gap remediation, restart and patch prompts |
-| [**jamf-fleet-toolkit**](https://github.com/IDavenportWA/jamf-fleet-toolkit) | Python automation for Jamf Pro fleet operations: compliance reporting, stale devices, smart group audits, policy drift. **Read-only by design**, OAuth2 client credentials |
+| [**jamf-fleet-reports**](https://github.com/IDavenportWA/jamf-fleet-reports) | Python automation for Jamf Pro fleet operations: compliance reporting, stale devices, smart group audits, policy drift. **Read-only by design**, OAuth2 client credentials |
 | [**jamf-compliance-bridge**](https://github.com/IDavenportWA/jamf-compliance-bridge) | Syncs Jamf smart-group compliance into Okta and Entra ID groups, so Conditional Access gates on live device health. **Dry-run by default** |
 
 ### In production
