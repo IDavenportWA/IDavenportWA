@@ -39,7 +39,8 @@ I design and run Apple device fleets and the identity infrastructure behind them
 
 - Restart, then reinstall, then escalate once to Slack, Teams or a ticket queue
 - A compliance deadline, with each app's own icon, and a mascot (Agent ASH) the service desk can rename and re-skin
-- Configured from one profile, App Auto-Patch style, and lint-checked in CI
+- A Self Service troubleshooter: scans the Mac, fixes one step at a time, understands problems typed in plain words ("my mouse stopped working"), and logs every fix as data
+- Configured from one profile, App Auto-Patch style, versioned releases, and lint-checked in CI
 
 <table>
 <tr>
