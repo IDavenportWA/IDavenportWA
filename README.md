@@ -88,7 +88,7 @@ Several tools in `jamf-toolkit` come in **pairs**: a control that enforces somet
 | Control | Verified by |
 |---|---|
 | [Jamf Connect privilege elevation](https://github.com/IDavenportWA/jamf-toolkit/tree/main/ConfigProfiles/JamfConnectPrivilegeElevation): 15-minute self-service admin with a mandatory reason | [Elevation reasons](https://github.com/IDavenportWA/jamf-toolkit/tree/main/ExtensionAttributes/PrivilegeElevationReasons) |
-| [A.S.H. (Agent Self-Heal)](https://github.com/IDavenportWA/jamf-toolkit/tree/main/Scripts/AgentSelfHeal): keeps required security apps healthy, with a compliance deadline | [Agent health](https://github.com/IDavenportWA/jamf-toolkit/tree/main/ExtensionAttributes/AgentHealth) |
+| [A.S.H. (Agent Self-Heal)](https://github.com/IDavenportWA/jamf-toolkit/tree/main/Scripts/AgentSelfHeal): keeps required security apps healthy, with a compliance deadline | [ASHhealth](https://github.com/IDavenportWA/jamf-toolkit/tree/main/ExtensionAttributes/ASHhealth) |
 | AI app allowlist | [AI app inventory](https://github.com/IDavenportWA/jamf-toolkit/tree/main/ExtensionAttributes/AIAppInventory) |
 | [VS Code extension allowlist](https://github.com/IDavenportWA/jamf-toolkit/tree/main/ConfigProfiles/VSCodeEnterpriseRestrictions): blocks unapproved AI assistants | [Installed extensions](https://github.com/IDavenportWA/jamf-toolkit/tree/main/ExtensionAttributes/VSCodeExtensions) |
 | FileVault enforcement | [Secure token holders](https://github.com/IDavenportWA/jamf-toolkit/tree/main/ExtensionAttributes/SecureTokenUsers) |
