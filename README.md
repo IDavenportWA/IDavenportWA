@@ -52,6 +52,24 @@ I design and run Apple device fleets and the identity infrastructure behind them
 
 ---
 
+## Featured: ForcePlatformSSO
+
+**Finds Macs that never finished Platform SSO registration, and walks the user through it.** On an enrolled Mac the profile can install fine while the registration prompt goes unseen. Nothing errors and no dashboard shows it, but the device never gets trusted. This closes that gap with no Jamf triggers, API calls or scope changes.
+
+- Checks Touch ID first, since Platform SSO binds its key to a fingerprint, and opens the settings if none is enrolled
+- Restarts `AppSSOAgent` to bring the missed prompt back, then one card ticks off each step live
+- Runs `jamfAAD` on success so compliance updates before the user is told they're done; exits `1` on timeout so the policy reports the failure
+- **Ran in production** against Microsoft Entra ID across a 300-Mac fleet; validated against Okta in a developer tenant
+
+<table>
+<tr>
+<td width="50%"><a href="https://github.com/IDavenportWA/jamf-toolkit/tree/main/Scripts/ForcePlatformSSO"><img src="https://raw.githubusercontent.com/IDavenportWA/jamf-toolkit/main/Scripts/ForcePlatformSSO/images/status-finishing.png" alt="ForcePlatformSSO: registration finishing"></a></td>
+<td width="50%"><a href="https://github.com/IDavenportWA/jamf-toolkit/tree/main/Scripts/ForcePlatformSSO"><img src="https://raw.githubusercontent.com/IDavenportWA/jamf-toolkit/main/Scripts/ForcePlatformSSO/images/registration-complete.png" alt="ForcePlatformSSO: all set"></a></td>
+</tr>
+</table>
+
+---
+
 ## What I've done
 
 | | |
