@@ -35,7 +35,7 @@ I design and run Apple device fleets and the identity infrastructure behind them
 
 <a href="https://github.com/IDavenportWA/jamf-toolkit/tree/main/Scripts/AgentSelfHeal"><img src="https://raw.githubusercontent.com/IDavenportWA/jamf-toolkit/main/Scripts/AgentSelfHeal/images/ash-banner.png" alt="A.S.H. Agent Self-Heal" width="100%"></a>
 
-**A.S.H.** (Agent Self-Heal) uses **W.R.E.N.C.H.** to troubleshoot: Watches, Repairs, Enforces, Nudges, Checks, Heals. It keeps the apps a Mac must have (EDR, VPN, DLP) installed, running and current, and only opens a ticket once the automation has run out of moves. A rewrite, for this portfolio, of the pattern behind the 82% → 98% compliance push.
+**A.S.H.** (Agent Self-Heal) uses **W.R.E.N.C.H.** to troubleshoot: Watch, Repair, Enforce, Nudge, Check, Heal. It keeps the apps a Mac must have (EDR, VPN, DLP) installed, running and current, and only opens a ticket once the automation has run out of moves. A rewrite, for this portfolio, of the pattern behind the 82% → 98% compliance push.
 
 - Restart, then reinstall, then escalate once to Slack, Teams or a ticket queue
 - A compliance deadline, with each app's own icon, and a mascot (Agent ASH) the service desk can rename and re-skin
